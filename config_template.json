@@ -1,0 +1,8 @@
+{
+    "omero": {
+        "hostname": "...",
+        "port": 0,
+        "servicename": "...",
+        "username": "..."
+    }
+}
